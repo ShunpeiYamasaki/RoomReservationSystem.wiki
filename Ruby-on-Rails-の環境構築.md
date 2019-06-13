@@ -1,5 +1,3 @@
-# Ruby on Rails の環境構築
-
 - WSLで環境構築
   - <https://qiita.com/yonori/items/f42ab868d4e1ab42d891>
   - <http://exrecord.net/how-to-construct-ruby-on-rails-environment-in-ubuntu>
