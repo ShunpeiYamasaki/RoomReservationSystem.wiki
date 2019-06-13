@@ -31,7 +31,7 @@ $ gem install rails
 $ rails --version
 
 // アプリ作成
-$ rails new room_reservation	//数分かかる
-$ cd room_reservation
+$ rails new sample	//数分かかる
+$ cd sample
 $ rails server	// "http://localhost:3000" にアクセスしてテストページが表示されれば準備完了
 ```
