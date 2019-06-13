@@ -1,1 +1,1 @@
-Welcome to the RoomReservationSystem wiki!
+[[環境構築]]
